@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# Local notes
+note.txt
+
+# Generated market data and prediction logs
+data/historical_data.csv
+data/historical_data_*.csv
+data/predictions.csv
+
+# Keep the fundamental CSV template because it documents the expected schema.
+!data/fundamental_data.csv
+
+# Generated model artifacts
+models/*.pkl
+models/*.png
+models/*.csv
+!models/.gitkeep
+
+# Logs
+*.log
